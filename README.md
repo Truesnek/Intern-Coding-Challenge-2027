@@ -11,3 +11,21 @@ The two sensors provide different output formats: one sensor outputs data in CSV
 Output:
 
 The output should consist of pairs of IDs, where one ID is from the first sensor, and the second ID is from the second sensor.
+
+## Running the solution
+
+Requires the .NET 10 SDK.
+
+Run from the repository root:
+
+```bash
+dotnet run --project src/SensorCorrelation -- SensorData1.csv SensorData2.json SensorOutput.json
+```
+
+Run the tests:
+
+```bash
+dotnet test
+```
+
+Invalid coordinates are skipped and reported in the console.
