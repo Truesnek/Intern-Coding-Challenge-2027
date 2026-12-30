@@ -28,4 +28,13 @@ Run the tests:
 dotnet test
 ```
 
-Invalid coordinates are skipped and reported in the console.
+Output format
+
+The output is stored as an array of ID pairs instead of a JSON object to allow multiple pairs to share the same sensor ID.
+
+[
+    [56, 46],
+    [24, 74]
+]
+
+Invalid coordinates are skipped and reported in the console. Duplicate IDs within the same dataset and malformed input files are reported as errors.
